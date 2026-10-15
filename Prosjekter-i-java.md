@@ -1,1 +1,1 @@
-waedsada
+I java så jeg lært meg programmeringsspråket java og jeg har erfart meg generelt i programmering. Vi har jobbet med klasser og objekter, blant med if setninger og noen type løkker her er et eksempel på et prosjekt jeg har jobbet med:
